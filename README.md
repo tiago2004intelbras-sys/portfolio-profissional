@@ -1,19 +1,22 @@
-# Portfólio profissional — Tiago Luiz Pereira | V2 candidata
+# Portfólio profissional — Tiago Luiz Pereira | V2
 
-Vitrine estática independente dos quatro projetos pessoais: ATA de Ausência, Vale do Ipê, LIA Afiliada Hub e Evolaro. Não distribui os repositórios privados, bancos, credenciais ou código de produção dos projetos. Não requer backend, dependências externas, frameworks ou APIs para o visitante.
+[**Acesse o portfólio profissional online**](https://tiago2004intelbras-sys.github.io/portfolio-profissional/)
+
+Vitrine estática independente de quatro projetos pessoais: ATA de Ausência, Vale do Ipê, LIA Afiliada Hub e Evolaro. Meu foco é investigação de falhas, qualidade de software, desenvolvimento e IA aplicada. Os repositórios de origem e dados privados são preservados.
 
 ## Estrutura
-- `index.html`: apresentação, filtros, método e vídeo.
-- `ata.html`, `vale.html`, `lia.html`, `evolaro.html`: estudos de caso independentes; galeria, comparações e demonstrações didáticas identificadas.
-- `style.css`: identidade visual, responsividade, acessibilidade e movimento reduzido.
-- `interactions.js`: filtros, progresso, estados sintéticos, slider A/B e ampliação nativa de mídia. Links, conteúdo essencial, vídeo e detalhes funcionam sem JavaScript.
-- Imagens e vídeos: evidências históricas identificadas. O Evolaro v21 foi aberto em contexto isolado para capturas reais: onboarding vazio e painel com perfil fictício. Nenhuma informação pessoal ou comercial foi usada.
+- Cinco páginas HTML: apresentação e quatro estudos de caso independentes.
+- CSS: identidade editorial, responsividade, contraste, foco e preferência por movimento reduzido.
+- JavaScript: filtros, estados sintéticos didáticos, slider A/B, galeria e progresso de leitura, sem dependências externas.
+- Capturas e vídeos originais identificados; diagramas explicativos separados de telas reais. Capturas históricas do Evolaro v21 usam perfil fictício em contexto isolado.
 
-## Publicação (aguardando aprovação)
-Depois de aprovada, atualizar somente o repositório público `tiago2004intelbras-sys/portfolio-profissional`. GitHub Pages já está configurado para `main / root`. Fazer uma alteração atômica que inclua todos os arquivos novos e atualizados, verificar deploy e respostas HTTP; preservar commit anterior `3c56c27640761ab6381177b0f25e383d228826f0`. Não publicar os ZIPs de código original nem relatórios privados.
+## Qualidade e publicação
+- 32/32 testes funcionais e de toque aprovados em Chromium.
+- Lighthouse mobile em laboratório: Performance 99, Acessibilidade 100, Boas Práticas 100 e SEO 100.
+- 25/25 arquivos web públicos retornaram HTTP 200, com hashes SHA-256 idênticos à candidata testada.
+- Dados de campo, Safari e iPhone físico ainda não foram homologados.
 
-## Rollback
-Caso a candidata seja reprovada após um futuro deploy, reverter o commit de publicação (sem reset forçado do histórico), esperar novo deploy e conferir todas as rotas públicas. A V1 permanece íntegra enquanto a V2 não é publicada.
+Publicado em GitHub Pages, sem servidor local para o visitante, backend ou credenciais. A V1 permanece recuperável no histórico: 3c56c27640761ab6381177b0f25e383d228826f0. A V2 de interface corresponde ao commit 7b101ba6b7b5ec6c9bd3ae0c131b667fd4dc826f.
 
 ## Evidência e autoria
-Métricas são checkpoints históricos; não equivalem a resultados atuais em produção. A visualização de comissão do LIA é uma explicação didática, não execução de API. O comparador de cenário do ATA usa a imagem A/B real, não gameplay. Projetos pessoais com assistência de IA, análise de falhas, testes, regressões e documentação. Nenhuma garantia de contratação é apresentada.
+Projetos pessoais de Tiago Luiz Pereira desenvolvidos com assistência de IA. As métricas apresentadas são checkpoints históricos e não certificações atuais. A demonstração de comissão do LIA é didática, não API comercial ativa; o comparador de ATA mostra render de bancada, não gameplay.
