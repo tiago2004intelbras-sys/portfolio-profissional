@@ -1,11 +1,19 @@
-# Portfólio — Tiago Luiz Pereira
+# Portfólio profissional — Tiago Luiz Pereira | V2 candidata
 
-Vitrine de quatro projetos pessoais independentes: ATA de Ausência, Vale do Ipê, LIA Afiliada Hub e Evolaro. Não é uma união dos aplicativos e não é uma distribuição dos repositórios privados.
+Vitrine estática independente dos quatro projetos pessoais: ATA de Ausência, Vale do Ipê, LIA Afiliada Hub e Evolaro. Não distribui os repositórios privados, bancos, credenciais ou código de produção dos projetos. Não requer backend, dependências externas, frameworks ou APIs para o visitante.
 
-## Publicação
-Site estático compatível com GitHub Pages: Settings → Pages → Deploy from a branch → main / root. Não requer servidor local para o visitante, API, credenciais ou backend. Mantenha os arquivos no mesmo diretório.
+## Estrutura
+- `index.html`: apresentação, filtros, método e vídeo.
+- `ata.html`, `vale.html`, `lia.html`, `evolaro.html`: estudos de caso independentes; galeria, comparações e demonstrações didáticas identificadas.
+- `style.css`: identidade visual, responsividade, acessibilidade e movimento reduzido.
+- `interactions.js`: filtros, progresso, estados sintéticos, slider A/B e ampliação nativa de mídia. Links, conteúdo essencial, vídeo e detalhes funcionam sem JavaScript.
+- Imagens e vídeos: evidências históricas identificadas. O Evolaro v21 foi aberto em contexto isolado para capturas reais: onboarding vazio e painel com perfil fictício. Nenhuma informação pessoal ou comercial foi usada.
 
-## Evidências
-Capturas/estudos originais são identificados por legenda; diagramas explicativos não simulam interfaces. Métricas são checkpoints históricos, não certificações atuais. O vídeo é uma apresentação visual sem áudio, não uma sessão de gameplay completa.
+## Publicação (aguardando aprovação)
+Depois de aprovada, atualizar somente o repositório público `tiago2004intelbras-sys/portfolio-profissional`. GitHub Pages já está configurado para `main / root`. Fazer uma alteração atômica que inclua todos os arquivos novos e atualizados, verificar deploy e respostas HTTP; preservar commit anterior `3c56c27640761ab6381177b0f25e383d228826f0`. Não publicar os ZIPs de código original nem relatórios privados.
 
-Projetos pessoais desenvolvidos com assistência de IA, com foco em análise de falhas, testes, regressões e documentação. O código deste site é independente dos projetos apresentados. Todos os direitos sobre os projetos permanecem reservados; nenhuma licença de distribuição é concedida aos assets de produção.
+## Rollback
+Caso a candidata seja reprovada após um futuro deploy, reverter o commit de publicação (sem reset forçado do histórico), esperar novo deploy e conferir todas as rotas públicas. A V1 permanece íntegra enquanto a V2 não é publicada.
+
+## Evidência e autoria
+Métricas são checkpoints históricos; não equivalem a resultados atuais em produção. A visualização de comissão do LIA é uma explicação didática, não execução de API. O comparador de cenário do ATA usa a imagem A/B real, não gameplay. Projetos pessoais com assistência de IA, análise de falhas, testes, regressões e documentação. Nenhuma garantia de contratação é apresentada.
