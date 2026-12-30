@@ -1,30 +1,22 @@
-# Portfólio profissional — Tiago Luiz Pereira | V3
+# Portfólio profissional — Tiago Luiz Pereira | V4
 
-[Visitar o portfólio](https://tiago2004intelbras-sys.github.io/portfolio-profissional/)
+Portfólio profissional de projetos pessoais em engenharia, QA, inteligência artificial aplicada e jogos. Quatro estudos de caso independentes, com evidências identificadas, correções, metodologia e limitações. Endereço oficial: https://tiago2004intelbras-sys.github.io/portfolio-profissional/. A V3 permanece recuperável no commit `35065013ceb2ac7c41d4c3ab295530e8d7549a7e`.
 
-Portfólio de projetos pessoais de engenharia de software, jogos, automação, QA e inteligência artificial aplicada. A apresentação evidencia problemas reais, investigação, decisões técnicas, correções e validação. Os projetos permanecem independentes; este repositório contém apenas a vitrine pública.
+## Experiência V4
 
-## Estudos de caso em vídeo
+- Apresentação institucional de 1min26s.
+- Estudos completos: ATA 3min44s, Vale do Ipê 3min42s, LIA 3min56s e Evolaro 3min44s.
+- Quatro resumos de 27–31 segundos; duração total aproximada de 18min29s.
+- Narração sintética em português brasileiro (Piper Faber, não a voz de Tiago); trilha procedural original. H.264/AAC em 1280×720, legendas sincronizadas, capítulos e transcrições. Sem reprodução automática.
+- Imagens e vídeos de evidências históricas, protótipos e visualizações explicativas identificados; não representam homologação de todas as funções em produção.
+- Navegação responsiva, galeria, índice navegável, animações com respeito à preferência de movimento reduzido, vídeo carregado somente sob demanda.
+- Arquitetura estática HTML/CSS/JS, com HTTPS e sem dependências externas ou banco de dados. Nenhuma credencial, código-fonte privado ou dado real de clientes.
 
-| Projeto | Duração | Conteúdo |
-|---|---:|---|
-| [ATA de Ausência](https://tiago2004intelbras-sys.github.io/portfolio-profissional/ata.html#filme) | 1:26 | Direção artística, interação, shaders, regressão e limites de validação mobile |
-| [Vale do Ipê](https://tiago2004intelbras-sys.github.io/portfolio-profissional/vale.html#filme) | 1:25 | Gameplay histórico, pixel art, animação, colisão e testes de navegação |
-| [LIA Afiliada Hub](https://tiago2004intelbras-sys.github.io/portfolio-profissional/lia.html#filme) | 1:26 | Evolução da interface, integrações offline, precisão financeira e segurança |
-| [Evolaro](https://tiago2004intelbras-sys.github.io/portfolio-profissional/evolaro.html#filme) | 1:26 | Jornada de uso, PWA, otimização e validação |
+## Autoria
+Tiago Luiz Pereira — [tiago2004intelbras-sys](https://github.com/tiago2004intelbras-sys). Desenvolvimento dos projetos pessoais assistido por IA. Evidências técnicas distinguem observação, simulação e teste. O portfólio apresenta competências, não garante entrevista ou contratação.
 
-Os quatro vídeos são estudos técnicos sem áudio, em H.264 1280×720, com capítulos e transcrições em português. As capturas históricas e demonstrações sintéticas são identificadas; não equivalem a funcionalidades atuais homologadas em produção.
+## Rollback
+A V3 permanece disponível no histórico. Caso necessário, reverta o commit da V4 sem reescrever o histórico e valide as cinco rotas e os ativos.
 
-## Engenharia do portfólio
-
-HTML, CSS e JavaScript sem dependências externas; GitHub Pages via HTTPS. Carregamento sob demanda dos vídeos, imagens de capa, navegação responsiva, estados de foco e preferência por movimento reduzido. Não há banco, credenciais ou código original dos projetos privados neste repositório.
-
-Validação da candidata V3: 89/89 verificações automatizadas em Chromium, nas larguras 1440, 390 e 320 px, incluindo reprodução dos quatro vídeos, transcrições, navegação e ausência de overflow. Os quatro MP4s foram integralmente decodificados sem erro por FFmpeg. Não representa teste físico no iPhone nem auditoria completa WCAG.
-
-## Autoria e evidências
-
-Tiago Luiz Pereira — [tiago2004intelbras-sys](https://github.com/tiago2004intelbras-sys). Projetos pessoais desenvolvidos com assistência de ferramentas de IA; contribuição, métodos e limites são descritos nos estudos. Métricas dos projetos são checkpoints históricos, não resultados de produção ou garantias de contratação.
-
-## Histórico e rollback
-
-V2: `ea79899c44f1577cec008657b4a04e392cbad6b2`. V1: `3c56c27640761ab6381177b0f25e383d228826f0`. Reverter o commit de V3 se necessário, sem reescrever o histórico, e verificar novamente o deploy.
+## Validação
+166/166 verificações funcionais em Chromium; 15 variantes responsivas; 10 scans axe sem achados automáticos; 172 referências locais íntegras. Lighthouse mobile (mediana de três): Performance 98, Accessibility 100, Best Practices 100, SEO 100. Sem homologação em iPhone físico ou avaliação humana de contratação.

@@ -1,26 +1,43 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.000
-01 / CONTEXTO — Evolaro
+00:00:00.000 --> 00:00:16.750
+Evolaro
 
-00:00:11.000 --> 00:00:21.000
-02 / PRIMEIRA EXPERIÊNCIA — Começar com dados controlados.
+00:00:16.750 --> 00:00:32.667
+A experiência inicial
 
-00:00:21.000 --> 00:00:32.000
-03 / ARQUITETURA — Separar execução do plano.
+00:00:32.667 --> 00:00:48.792
+Contexto com limites explícitos
 
-00:00:32.000 --> 00:00:43.000
-04 / NUTRIÇÃO — Catálogo sob demanda e origem rastreável.
+00:00:48.792 --> 00:01:03.792
+Treino, alimentação e progresso
 
-00:00:43.000 --> 00:00:55.000
-05 / OTIMIZAÇÃO — Menos bytes sem apagar o catálogo.
+00:01:03.792 --> 00:01:17.542
+O plano não é a execução
 
-00:00:55.000 --> 00:01:06.000
-06 / VALIDAÇÃO — Resistir a falhas e atualizações.
+00:01:17.542 --> 00:01:32.958
+Carregar quando necessário
 
-00:01:06.000 --> 00:01:16.000
-07 / CONTRIBUIÇÃO — Meu foco: experiência com dados seguros.
+00:01:32.958 --> 00:01:47.208
+Separação de responsabilidades
 
-00:01:16.000 --> 00:01:26.000
-08 / PRÓXIMO MARCO — Validar a versão de uso real.
+00:01:47.208 --> 00:02:01.542
+3.002.231 B → 248.880 B
 
+00:02:01.542 --> 00:02:16.875
+−91,7% no HTML inicial
+
+00:02:16.875 --> 00:02:34.292
+Recuperação e integridade
+
+00:02:34.292 --> 00:02:51.500
+33 PWA + 33 E2E
+
+00:02:51.500 --> 00:03:07.958
+Limites da validação histórica
+
+00:03:07.958 --> 00:03:28.583
+Experiência com integridade
+
+00:03:28.583 --> 00:03:43.542
+Otimizar sem perder informação

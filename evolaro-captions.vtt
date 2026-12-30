@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.129
+Evolaro é uma aplicação web progressiva
+voltada a treino, alimentação e
+acompanhamento de evolução.
+
+00:00:06.240 --> 00:00:11.000
+Seu desenho procura reunir rotinas e
+informações em uma experiência responsiva,
+
+00:00:11.110 --> 00:00:16.381
+com atenção à recuperação dos registros e à
+possibilidade de sincronização opcional.
+
+00:00:16.970 --> 00:00:23.158
+A distribuição histórica, versão vinte e
+um, foi aberta isoladamente para registrar
+a interface.
+
+00:00:23.268 --> 00:00:26.763
+A demonstração não utilizou dados de um
+usuário real.
+
+00:00:26.873 --> 00:00:32.295
+Foi criado um perfil fictício no navegador,
+sem conexão externa, para observar o fluxo.
+
+00:00:32.887 --> 00:00:39.876
+Na tela de entrada, a versão histórica
+solicita contexto e medidas e apresenta os
+limites das estimativas.
+
+00:00:39.986 --> 00:00:48.403
+Esse cuidado importa porque a organização
+de dados deve apoiar o acompanhamento de
+rotina sem transformar uma estimativa em
+uma prescrição individual.
+
+00:00:49.012 --> 00:00:54.445
+A interface de resumo apresenta o acesso às
+seções de treino, alimentação e progresso.
+
+00:00:54.555 --> 00:01:00.929
+A captura corresponde à aplicação histórica
+em execução no navegador, não a um mockup
+de aparência futura,
+
+00:01:01.039 --> 00:01:03.431
+nem ao estado atual da produção.
+
+00:01:04.012 --> 00:01:08.563
+O fluxo de treino separa um protocolo
+protegido da execução de uma sessão.
+
+00:01:08.673 --> 00:01:13.781
+A ideia é que o registro do que foi
+realizado não altere inadvertidamente o
+plano-base,
+
+00:01:13.891 --> 00:01:17.177
+preservando a diferença entre o planejado e
+o que aconteceu.
+
+00:01:17.762 --> 00:01:21.140
+O catálogo nutricional introduz um problema
+diferente.
+
+00:01:21.250 --> 00:01:27.462
+O acervo precisa estar disponível para
+consulta, mas isso não significa que todos
+os seus dados tenham de
+
+00:01:27.572 --> 00:01:32.564
+ser incorporados ao documento inicial que o
+navegador carrega para apresentar a
+aplicação.
+
+00:01:33.178 --> 00:01:39.355
+A arquitetura registrada separou o catálogo
+do HTML inicial e passou a carregá-lo
+conforme a operação.
+
+00:01:39.465 --> 00:01:46.826
+Essa abordagem permite estudar o peso da
+estrutura inicial sem confundir a
+otimização com a simples remoção de
+informações do produto.
+
+00:01:47.428 --> 00:01:52.885
+No baseline histórico de outubro, o HTML
+inicial passou de três milhões, dois mil,
+
+00:01:52.995 --> 00:01:58.649
+duzentos e trinta e um bytes para duzentos
+e quarenta e oito mil, oitocentos e oitenta
+bytes.
+
+00:01:58.759 --> 00:02:01.162
+O binário nutricional foi mantido.
+
+00:02:01.762 --> 00:02:09.378
+Essa diferença corresponde a uma redução de
+aproximadamente noventa e um vírgula sete
+por cento no tamanho do HTML inicial.
+
+00:02:09.488 --> 00:02:16.477
+É uma medição de bytes, não de segundos de
+carregamento, e não equivale à redução de
+todo o catálogo ou aplicativo.
+
+00:02:17.095 --> 00:02:21.507
+Outra frente envolveu a recuperação diante
+de falhas e atualizações.
+
+00:02:21.617 --> 00:02:28.304
+O trabalho documentou versionamento de
+cache, verificação de integridade e
+snapshots anteriores à restauração.
+
+00:02:28.414 --> 00:02:33.929
+A proposta é reduzir o risco de substituir
+um histórico válido por dados
+incompatíveis.
+
+00:02:34.512 --> 00:02:40.886
+No checkpoint de vinte e um de outubro,
+foram registradas trinta e três
+verificações PWA e trinta e
+
+00:02:40.996 --> 00:02:48.449
+três verificações de navegador de ponta a
+ponta aprovadas, além de verificações no
+PostgreSQL relacionadas a políticas de
+
+00:02:48.559 --> 00:02:51.102
+acesso e chamadas de procedimentos.
+
+00:02:51.720 --> 00:02:56.898
+O teste de funcionamento em produção
+daquele relatório estava bloqueado por
+autenticação.
+
+00:02:57.008 --> 00:03:05.042
+Assim, as evidências históricas não aprovam
+o estado atual do servidor, a sincronização
+com contas reais ou o desempenho em um
+iPhone.
+
+00:03:05.152 --> 00:03:07.567
+São camadas diferentes de validação.
+
+00:03:08.178 --> 00:03:16.178
+Tiago acompanhou decisões de arquitetura e
+recuperação, definiu prioridades de
+integridade e solicitou comparações entre
+versões.
+
+00:03:16.288 --> 00:03:21.802
+A implementação, a investigação e as
+revisões foram assistidas por inteligência
+artificial.
+
+00:03:21.912 --> 00:03:28.217
+O próximo marco exige testes autorizados de
+login, sincronização, persistência e
+dispositivo.
+
+00:03:28.803 --> 00:03:34.620
+O Evolaro mostra como uma melhoria de
+software pode ser quantificada sem exagerar
+seus efeitos.
+
+00:03:34.730 --> 00:03:43.159
+Reduzir bytes, preservar informações e
+documentar os limites dos testes são etapas
+distintas de uma evolução tecnicamente
+responsável.

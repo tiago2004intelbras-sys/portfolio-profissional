@@ -1,0 +1,189 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.712
+LIA Afiliada Hub é um projeto pessoal de
+software para organizar operações de
+afiliados.
+
+00:00:05.822 --> 00:00:11.325
+Seu objetivo é criar uma estrutura que
+ajude a acompanhar canais, registros e
+comissões,
+
+00:00:11.435 --> 00:00:16.230
+mantendo uma distinção clara entre
+informações confirmadas e dados de
+demonstração.
+
+00:00:16.845 --> 00:00:21.083
+O começo foi uma aplicação web progressiva
+chamada Comissão OS.
+
+00:00:21.193 --> 00:00:29.296
+Esse protótipo, feito com HTML, CSS e
+JavaScript, reunia registros locais, um
+painel de acompanhamento,
+
+00:00:29.406 --> 00:00:34.050
+radar de oportunidades e recursos de
+importação e exportação de CSV.
+
+00:00:34.637 --> 00:00:39.153
+A versão histórica foi aberta de forma
+isolada para documentar a interface.
+
+00:00:39.263 --> 00:00:42.630
+Os produtos e valores exibidos eram
+fictícios.
+
+00:00:42.740 --> 00:00:51.656
+O protótipo não consultava APIs comerciais
+privadas nem sincronizava contas com um
+servidor, limitações importantes para
+entender o seu estágio inicial.
+
+00:00:52.262 --> 00:00:57.161
+Duas verificações originais desse protótipo
+foram executadas novamente offline.
+
+00:00:57.271 --> 00:01:01.544
+Uma cobriu a estrutura HTML e os recursos
+da aplicação.
+
+00:01:01.654 --> 00:01:09.096
+A outra verificou a leitura de CSV, células
+entre aspas, separadores e formatos
+numéricos utilizados no Brasil.
+
+00:01:09.678 --> 00:01:17.190
+Com a evolução do projeto, o sistema passou
+a utilizar React, TypeScript, TanStack,
+Supabase e Cloudflare.
+
+00:01:17.300 --> 00:01:26.600
+A mudança trouxe novas responsabilidades:
+definir permissões, proteger informações de
+cada conta e separar a interface das regras
+que interpretam os dados.
+
+00:01:27.220 --> 00:01:32.282
+A entrada pública do sistema foi capturada
+em trinta de dezembro, por HTTPS.
+
+00:01:32.392 --> 00:01:35.608
+O formulário exige acesso autorizado por
+convite.
+
+00:01:35.718 --> 00:01:43.450
+A imagem mostra somente a entrada vazia;
+nenhum login foi realizado nessa captura e
+nenhum dado de cliente foi consultado.
+
+00:01:44.053 --> 00:01:51.077
+Uma parte importante do desenvolvimento foi
+identificar a diferença entre uma comissão
+desconhecida e uma comissão igual a zero.
+
+00:01:51.187 --> 00:01:54.392
+O primeiro caso significa falta de
+confirmação.
+
+00:01:54.502 --> 00:01:58.101
+O segundo significa que o valor foi
+confirmado como zero.
+
+00:01:58.211 --> 00:02:01.868
+Tratar os dois como iguais altera o
+significado da informação.
+
+00:02:02.470 --> 00:02:08.867
+A solução documentada preservou três
+estados: desconhecido, zero confirmado e
+valor conhecido.
+
+00:02:08.977 --> 00:02:11.659
+A regra de subtotal também foi corrigida.
+
+00:02:11.769 --> 00:02:17.980
+Uma comissão ausente não deve apagar a soma
+dos valores que já foram confirmados pelas
+entradas disponíveis.
+
+00:02:18.595 --> 00:02:27.384
+Em um caso sintético, uma comissão de doze
+reais e trinta e quatro centavos permaneceu
+no subtotal, mesmo com outra comissão
+desconhecida.
+
+00:02:27.494 --> 00:02:32.347
+O resultado exibe o valor conhecido junto à
+indicação de que ainda existe uma
+pendência.
+
+00:02:32.928 --> 00:02:38.025
+O checkpoint de dezenove de dezembro reuniu
+onze plataformas e vinte e três operações.
+
+00:02:38.135 --> 00:02:41.966
+O lote registrou oitenta e nove testes
+offline aprovados.
+
+00:02:42.076 --> 00:02:48.764
+Também documentou testes de regressão e
+recuperação da versão anterior,
+fundamentais para mudanças seguras.
+
+00:02:49.345 --> 00:02:53.385
+Nesse lote, nenhuma API comercial real foi
+conciliada.
+
+00:02:53.495 --> 00:02:59.660
+Os resultados demonstram o comportamento de
+cenários controlados; não demonstram uma
+integração ativa,
+
+00:02:59.770 --> 00:03:04.670
+uma venda realizada ou o funcionamento de
+todas as operações em um ambiente
+comercial.
+
+00:03:05.262 --> 00:03:10.962
+Tiago definiu o propósito operacional, as
+prioridades de integração e as regras de
+qualidade.
+
+00:03:11.072 --> 00:03:19.756
+Com assistência de agentes de inteligência
+artificial, investigou falhas, solicitou
+testes de regressão e acompanhou a
+documentação das limitações,
+
+00:03:19.866 --> 00:03:22.920
+sem reivindicar autoria manual de todo o
+código.
+
+00:03:23.512 --> 00:03:30.919
+A etapa seguinte depende de homologação
+autorizada, validando a persistência e os
+contratos oficiais de cada integração.
+
+00:03:31.029 --> 00:03:38.889
+Uma mudança só deve ser considerada
+comercialmente aprovada depois que os
+registros puderem ser comparados com fontes
+confiáveis,
+
+00:03:38.999 --> 00:03:41.623
+respeitando as permissões das contas.
+
+00:03:42.220 --> 00:03:44.379
+O LIA continua em desenvolvimento.
+
+00:03:44.489 --> 00:03:52.291
+Seu estudo de caso destaca uma prioridade
+de engenharia: uma interface útil depende
+de dados cujo significado, origem,
+
+00:03:52.401 --> 00:03:55.838
+integridade e limitações podem ser
+explicados.

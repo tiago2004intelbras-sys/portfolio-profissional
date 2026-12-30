@@ -1,0 +1,180 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.698
+Ata de Ausência nasceu como um thriller de
+investigação em primeira pessoa, concebido
+para dispositivos móveis.
+
+00:00:06.808 --> 00:00:13.751
+Helena Valença confronta pistas
+relacionadas a uma certidão de óbito, em
+uma experiência construída ao redor da
+tensão
+
+00:00:13.861 --> 00:00:16.682
+audiovisual e da continuidade narrativa.
+
+00:00:17.303 --> 00:00:24.734
+A intenção de Tiago é fazer com que
+iluminação, ruídos, objetos e diálogos
+sustentem o suspense de forma integrada.
+
+00:00:24.844 --> 00:00:31.218
+Esse objetivo depende de sistemas
+previsíveis: uma falha de interação pode
+interromper justamente o momento em que a
+
+00:00:31.328 --> 00:00:33.545
+história deveria prender a atenção.
+
+00:00:34.137 --> 00:00:42.055
+Na produção dos ambientes, as cenas, os
+objetos, os materiais e os personagens
+precisam ser avaliados como partes de um
+conjunto.
+
+00:00:42.165 --> 00:00:48.875
+Este estudo registrado em Blender é uma
+comparação visual de bancada, não uma
+demonstração do jogo rodando no celular.
+
+00:00:49.470 --> 00:00:55.763
+Uma forma de investigar mudanças visuais é
+repetir a comparação usando a mesma câmera
+e o mesmo contexto.
+
+00:00:55.873 --> 00:01:03.326
+Assim, as diferenças ficam observáveis sem
+confundir uma alteração na geometria com
+uma mudança no enquadramento ou na
+iluminação.
+
+00:01:03.928 --> 00:01:06.982
+A personagem também exige uma avaliação
+própria.
+
+00:01:07.092 --> 00:01:12.119
+A identidade visual, a roupa e a silhueta
+precisam permanecer coerentes.
+
+00:01:12.229 --> 00:01:20.182
+O modelo utilizado como referência de
+produção não deve ser confundido com a
+versão otimizada que efetivamente será
+renderizada em tempo real.
+
+00:01:20.803 --> 00:01:24.669
+Um problema concreto apareceu na interação
+entre Inês e uma bandeja.
+
+00:01:24.779 --> 00:01:30.666
+Os dois elementos podiam competir pelo
+foco, e o objeto errado interferia com a
+progressão da história.
+
+00:01:30.776 --> 00:01:34.410
+Era um problema de lógica, além de um
+problema de experiência.
+
+00:01:35.012 --> 00:01:39.551
+A correção adotada na primeira revisão foi
+limitar o foco à interação ativa.
+
+00:01:39.661 --> 00:01:46.476
+Em vez de alterar muitos componentes ao
+mesmo tempo, o ajuste procurou resolver uma
+regra específica e permitir
+
+00:01:46.586 --> 00:01:49.976
+verificar os comportamentos esperados
+depois da mudança.
+
+00:01:50.595 --> 00:01:57.410
+As verificações seguintes trataram
+progressão, salvamento e reabertura do jogo
+como partes da mesma investigação.
+
+00:01:57.520 --> 00:02:02.176
+A correção não é suficiente se uma escolha
+desaparece ao carregar um save.
+
+00:02:02.286 --> 00:02:06.071
+Por isso, a regressão precisa acompanhar a
+lógica que foi alterada.
+
+00:02:06.678 --> 00:02:11.601
+A etapa de desempenho incluiu uma
+investigação de shaders e de atualizações
+do menu.
+
+00:02:11.711 --> 00:02:18.062
+No recorte medido pela revisão R vinte, as
+chamadas de atualização passaram de trinta
+e duas para quatro,
+
+00:02:18.172 --> 00:02:20.714
+observando os mesmos doze quadros.
+
+00:02:21.303 --> 00:02:27.828
+Isso representa uma redução de oitenta e
+sete vírgula cinco por cento na quantidade
+de chamadas daquele recorte.
+
+00:02:27.938 --> 00:02:34.834
+Não demonstra, por si só, uma melhora
+equivalente na taxa de quadros, na memória
+ou na temperatura de um aparelho real.
+
+00:02:35.428 --> 00:02:41.976
+A versão R dezenove registrou quinhentas e
+vinte e seis verificações de rotas chamadas
+asserts.
+
+00:02:42.086 --> 00:02:47.253
+A revisão seguinte documentou dezessete
+sondas de shaders em renderizadores de
+software.
+
+00:02:47.363 --> 00:02:53.586
+São evidências úteis de bancada, não uma
+garantia de que todos os dispositivos
+funcionarão da mesma forma.
+
+00:02:54.178 --> 00:03:01.922
+Tiago definiu a direção narrativa e
+gráfica, organizou critérios de qualidade e
+acompanhou a investigação dos defeitos.
+
+00:03:02.032 --> 00:03:09.010
+Agentes de inteligência artificial apoiaram
+a implementação, a produção dos recursos
+artísticos e os testes.
+
+00:03:09.120 --> 00:03:12.812
+A documentação preserva essa distinção
+entre contribuições.
+
+00:03:13.428 --> 00:03:19.593
+As candidatas integram os primeiros dois
+capítulos, mas ainda dependem de
+homologação física no iPhone.
+
+00:03:19.703 --> 00:03:27.737
+O próximo marco exige verificar toque,
+áudio, estabilidade, tempos de quadro e
+integridade do save em condições
+representativas de uso.
+
+00:03:28.345 --> 00:03:34.429
+A proposta do projeto continua sendo
+construir uma experiência de suspense
+tecnicamente consistente.
+
+00:03:34.539 --> 00:03:38.730
+Seu valor como estudo de caso está no
+processo de identificar problemas,
+
+00:03:38.840 --> 00:03:43.995
+corrigir causas específicas e exigir
+evidências antes de declarar uma etapa
+concluída.
