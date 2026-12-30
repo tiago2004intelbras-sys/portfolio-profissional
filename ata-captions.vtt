@@ -1,180 +1,259 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:06.698
+00:00:00.140 --> 00:00:03.482
 Ata de Ausência nasceu como um thriller de
-investigação em primeira pessoa, concebido
-para dispositivos móveis.
+investigação
 
-00:00:06.808 --> 00:00:13.751
+00:00:03.482 --> 00:00:06.825
+em primeira pessoa, concebido para
+dispositivos móveis.
+
+00:00:06.925 --> 00:00:10.732
 Helena Valença confronta pistas
-relacionadas a uma certidão de óbito, em
-uma experiência construída ao redor da
-tensão
+relacionadas a uma certidão
 
-00:00:13.861 --> 00:00:16.682
+00:00:10.732 --> 00:00:14.475
+de óbito, em uma experiência construída ao
+redor da tensão
+
+00:00:14.575 --> 00:00:17.391
 audiovisual e da continuidade narrativa.
 
-00:00:17.303 --> 00:00:24.734
+00:00:17.848 --> 00:00:21.428
 A intenção de Tiago é fazer com que
-iluminação, ruídos, objetos e diálogos
-sustentem o suspense de forma integrada.
+iluminação, ruídos,
 
-00:00:24.844 --> 00:00:31.218
+00:00:21.428 --> 00:00:25.268
+objetos e diálogos sustentem o suspense de
+forma integrada.
+
+00:00:25.368 --> 00:00:28.888
 Esse objetivo depende de sistemas
-previsíveis: uma falha de interação pode
-interromper justamente o momento em que a
+previsíveis: uma falha
 
-00:00:31.328 --> 00:00:33.545
+00:00:28.888 --> 00:00:32.596
+de interação pode interromper justamente o
+momento em que a
+
+00:00:32.696 --> 00:00:35.086
 história deveria prender a atenção.
 
-00:00:34.137 --> 00:00:42.055
+00:00:35.186 --> 00:00:38.229
+O trecho mostra uma gravação histórica de
+quinze de
+
+00:00:38.229 --> 00:00:41.690
+dezembro: a aproximação de Inês e a
+exploração do arquivo,
+
+00:00:41.790 --> 00:00:44.584
+sem afirmar que a revisão atual foi
+homologada.
+
+00:00:45.057 --> 00:00:48.982
 Na produção dos ambientes, as cenas, os
-objetos, os materiais e os personagens
-precisam ser avaliados como partes de um
-conjunto.
+objetos, os materiais e
 
-00:00:42.165 --> 00:00:48.875
+00:00:48.982 --> 00:00:53.031
+os personagens precisam ser avaliados como
+partes de um conjunto.
+
+00:00:53.131 --> 00:00:56.653
 Este estudo registrado em Blender é uma
-comparação visual de bancada, não uma
-demonstração do jogo rodando no celular.
+comparação visual
 
-00:00:49.470 --> 00:00:55.763
+00:00:56.653 --> 00:01:00.359
+de bancada, não uma demonstração do jogo
+rodando no celular.
+
+00:01:00.807 --> 00:01:04.135
 Uma forma de investigar mudanças visuais é
-repetir a comparação usando a mesma câmera
-e o mesmo contexto.
+repetir a
 
-00:00:55.873 --> 00:01:03.326
+00:01:04.135 --> 00:01:07.463
+comparação usando a mesma câmera e o mesmo
+contexto.
+
+00:01:07.563 --> 00:01:11.743
 Assim, as diferenças ficam observáveis sem
-confundir uma alteração na geometria com
-uma mudança no enquadramento ou na
-iluminação.
+confundir uma alteração
 
-00:01:03.928 --> 00:01:06.982
+00:01:11.743 --> 00:01:15.733
+na geometria com uma mudança no
+enquadramento ou na iluminação.
+
+00:01:16.182 --> 00:01:19.275
 A personagem também exige uma avaliação
 própria.
 
-00:01:07.092 --> 00:01:12.119
+00:01:19.375 --> 00:01:24.077
 A identidade visual, a roupa e a silhueta
 precisam permanecer coerentes.
 
-00:01:12.229 --> 00:01:20.182
+00:01:24.177 --> 00:01:28.816
 O modelo utilizado como referência de
-produção não deve ser confundido com a
-versão otimizada que efetivamente será
-renderizada em tempo real.
+produção não deve ser confundido
 
-00:01:20.803 --> 00:01:24.669
+00:01:28.816 --> 00:01:33.521
+com a versão otimizada que efetivamente
+será renderizada em tempo real.
+
+00:01:33.973 --> 00:01:37.856
 Um problema concreto apareceu na interação
 entre Inês e uma bandeja.
 
-00:01:24.779 --> 00:01:30.666
+00:01:37.956 --> 00:01:40.831
 Os dois elementos podiam competir pelo
-foco, e o objeto errado interferia com a
-progressão da história.
+foco, e o
 
-00:01:30.776 --> 00:01:34.410
+00:01:40.831 --> 00:01:44.066
+objeto errado interferia com a progressão
+da história.
+
+00:01:44.166 --> 00:01:48.023
 Era um problema de lógica, além de um
 problema de experiência.
 
-00:01:35.012 --> 00:01:39.551
+00:01:48.473 --> 00:01:53.444
 A correção adotada na primeira revisão foi
 limitar o foco à interação ativa.
 
-00:01:39.661 --> 00:01:46.476
+00:01:53.544 --> 00:01:56.899
 Em vez de alterar muitos componentes ao
-mesmo tempo, o ajuste procurou resolver uma
-regra específica e permitir
+mesmo tempo, o
 
-00:01:46.586 --> 00:01:49.976
+00:01:56.899 --> 00:02:00.378
+ajuste procurou resolver uma regra
+específica e permitir
+
+00:02:00.478 --> 00:02:03.934
 verificar os comportamentos esperados
 depois da mudança.
 
-00:01:50.595 --> 00:01:57.410
+00:02:04.390 --> 00:02:07.891
 As verificações seguintes trataram
-progressão, salvamento e reabertura do jogo
-como partes da mesma investigação.
+progressão, salvamento
 
-00:01:57.520 --> 00:02:02.176
+00:02:07.891 --> 00:02:11.269
+e reabertura do jogo como partes da mesma
+investigação.
+
+00:02:11.369 --> 00:02:15.956
 A correção não é suficiente se uma escolha
 desaparece ao carregar um save.
 
-00:02:02.286 --> 00:02:06.071
+00:02:16.056 --> 00:02:20.045
 Por isso, a regressão precisa acompanhar a
 lógica que foi alterada.
 
-00:02:06.678 --> 00:02:11.601
+00:02:20.515 --> 00:02:23.353
 A etapa de desempenho incluiu uma
-investigação de shaders e de atualizações
-do menu.
+investigação
 
-00:02:11.711 --> 00:02:18.062
+00:02:23.353 --> 00:02:25.635
+de shaders e de atualizações do menu.
+
+00:02:25.735 --> 00:02:28.998
 No recorte medido pela revisão R vinte, as
-chamadas de atualização passaram de trinta
-e duas para quatro,
+chamadas
 
-00:02:18.172 --> 00:02:20.714
+00:02:28.998 --> 00:02:32.388
+de atualização passaram de trinta e duas
+para quatro,
+
+00:02:32.488 --> 00:02:34.835
 observando os mesmos doze quadros.
 
-00:02:21.303 --> 00:02:27.828
+00:02:35.307 --> 00:02:38.760
 Isso representa uma redução de oitenta e
-sete vírgula cinco por cento na quantidade
-de chamadas daquele recorte.
+sete vírgula
 
-00:02:27.938 --> 00:02:34.834
+00:02:38.760 --> 00:02:42.539
+cinco por cento na quantidade de chamadas
+daquele recorte.
+
+00:02:42.639 --> 00:02:46.249
 Não demonstra, por si só, uma melhora
-equivalente na taxa de quadros, na memória
-ou na temperatura de um aparelho real.
+equivalente na taxa de
 
-00:02:35.428 --> 00:02:41.976
+00:02:46.249 --> 00:02:49.739
+quadros, na memória ou na temperatura de
+um aparelho real.
+
+00:02:50.182 --> 00:02:53.580
 A versão R dezenove registrou quinhentas e
-vinte e seis verificações de rotas chamadas
+vinte
+
+00:02:53.580 --> 00:02:56.838
+e seis verificações de rotas chamadas
 asserts.
 
-00:02:42.086 --> 00:02:47.253
+00:02:56.938 --> 00:03:00.051
 A revisão seguinte documentou dezessete
-sondas de shaders em renderizadores de
-software.
+sondas
 
-00:02:47.363 --> 00:02:53.586
+00:03:00.051 --> 00:03:02.826
+de shaders em renderizadores de software.
+
+00:03:02.926 --> 00:03:06.231
 São evidências úteis de bancada, não uma
-garantia de que todos os dispositivos
-funcionarão da mesma forma.
+garantia de
 
-00:02:54.178 --> 00:03:01.922
+00:03:06.231 --> 00:03:09.599
+que todos os dispositivos funcionarão da
+mesma forma.
+
+00:03:10.057 --> 00:03:13.590
 Tiago definiu a direção narrativa e
-gráfica, organizou critérios de qualidade e
-acompanhou a investigação dos defeitos.
+gráfica, organizou
 
-00:03:02.032 --> 00:03:09.010
-Agentes de inteligência artificial apoiaram
-a implementação, a produção dos recursos
-artísticos e os testes.
+00:03:13.590 --> 00:03:17.777
+critérios de qualidade e acompanhou a
+investigação dos defeitos.
 
-00:03:09.120 --> 00:03:12.812
+00:03:17.877 --> 00:03:21.681
+Agentes de inteligência artificial
+apoiaram a implementação,
+
+00:03:21.681 --> 00:03:24.661
+a produção dos recursos artísticos e os
+testes.
+
+00:03:24.761 --> 00:03:28.729
 A documentação preserva essa distinção
 entre contribuições.
 
-00:03:13.428 --> 00:03:19.593
+00:03:29.182 --> 00:03:32.371
 As candidatas integram os primeiros dois
-capítulos, mas ainda dependem de
-homologação física no iPhone.
+capítulos,
 
-00:03:19.703 --> 00:03:27.737
+00:03:32.371 --> 00:03:35.560
+mas ainda dependem de homologação física
+no iPhone.
+
+00:03:35.660 --> 00:03:40.026
 O próximo marco exige verificar toque,
-áudio, estabilidade, tempos de quadro e
-integridade do save em condições
-representativas de uso.
+áudio, estabilidade, tempos
 
-00:03:28.345 --> 00:03:34.429
+00:03:40.026 --> 00:03:44.524
+de quadro e integridade do save em
+condições representativas de uso.
+
+00:03:44.973 --> 00:03:48.249
 A proposta do projeto continua sendo
-construir uma experiência de suspense
-tecnicamente consistente.
+construir uma
 
-00:03:34.539 --> 00:03:38.730
+00:03:48.249 --> 00:03:51.459
+experiência de suspense tecnicamente
+consistente.
+
+00:03:51.559 --> 00:03:56.124
 Seu valor como estudo de caso está no
 processo de identificar problemas,
 
-00:03:38.840 --> 00:03:43.995
+00:03:56.224 --> 00:03:59.338
 corrigir causas específicas e exigir
-evidências antes de declarar uma etapa
-concluída.
+evidências
+
+00:03:59.338 --> 00:04:01.856
+antes de declarar uma etapa concluída.

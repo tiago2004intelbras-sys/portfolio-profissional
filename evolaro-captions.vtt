@@ -1,178 +1,258 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:06.129
+00:00:00.140 --> 00:00:03.152
 Evolaro é uma aplicação web progressiva
-voltada a treino, alimentação e
-acompanhamento de evolução.
+voltada a
 
-00:00:06.240 --> 00:00:11.000
+00:00:03.152 --> 00:00:06.163
+treino, alimentação e acompanhamento de
+evolução.
+
+00:00:06.263 --> 00:00:11.277
 Seu desenho procura reunir rotinas e
 informações em uma experiência responsiva,
 
-00:00:11.110 --> 00:00:16.381
-com atenção à recuperação dos registros e à
-possibilidade de sincronização opcional.
+00:00:11.377 --> 00:00:16.859
+com atenção à recuperação dos registros e
+à possibilidade de sincronização opcional.
 
-00:00:16.970 --> 00:00:23.158
+00:00:17.307 --> 00:00:20.291
 A distribuição histórica, versão vinte e
-um, foi aberta isoladamente para registrar
-a interface.
+um, foi
 
-00:00:23.268 --> 00:00:26.763
+00:00:20.291 --> 00:00:23.213
+aberta isoladamente para registrar a
+interface.
+
+00:00:23.313 --> 00:00:26.684
 A demonstração não utilizou dados de um
 usuário real.
 
-00:00:26.873 --> 00:00:32.295
-Foi criado um perfil fictício no navegador,
-sem conexão externa, para observar o fluxo.
+00:00:26.784 --> 00:00:29.471
+Foi criado um perfil fictício no
+navegador,
 
-00:00:32.887 --> 00:00:39.876
+00:00:29.471 --> 00:00:32.157
+sem conexão externa, para observar o
+fluxo.
+
+00:00:32.598 --> 00:00:36.305
 Na tela de entrada, a versão histórica
-solicita contexto e medidas e apresenta os
-limites das estimativas.
+solicita contexto
 
-00:00:39.986 --> 00:00:48.403
+00:00:36.305 --> 00:00:39.549
+e medidas e apresenta os limites das
+estimativas.
+
+00:00:39.649 --> 00:00:44.728
 Esse cuidado importa porque a organização
-de dados deve apoiar o acompanhamento de
-rotina sem transformar uma estimativa em
-uma prescrição individual.
+de dados deve apoiar o acompanhamento
 
-00:00:49.012 --> 00:00:54.445
-A interface de resumo apresenta o acesso às
+00:00:44.728 --> 00:00:49.228
+de rotina sem transformar uma estimativa
+em uma prescrição individual.
+
+00:00:49.682 --> 00:00:52.297
+A interface de resumo apresenta o acesso
+às
+
+00:00:52.297 --> 00:00:54.852
 seções de treino, alimentação e progresso.
 
-00:00:54.555 --> 00:01:00.929
-A captura corresponde à aplicação histórica
-em execução no navegador, não a um mockup
-de aparência futura,
+00:00:54.952 --> 00:00:58.338
+A captura corresponde à aplicação
+histórica em execução
 
-00:01:01.039 --> 00:01:03.431
+00:00:58.338 --> 00:01:01.416
+no navegador, não a um mockup de aparência
+futura,
+
+00:01:01.516 --> 00:01:03.670
 nem ao estado atual da produção.
 
-00:01:04.012 --> 00:01:08.563
+00:01:03.770 --> 00:01:07.022
+As telas foram gravadas numa distribuição
+histórica
+
+00:01:07.022 --> 00:01:10.146
+isolada, com perfil fictício e sem
+sincronização.
+
+00:01:10.598 --> 00:01:15.228
 O fluxo de treino separa um protocolo
 protegido da execução de uma sessão.
 
-00:01:08.673 --> 00:01:13.781
+00:01:15.328 --> 00:01:18.074
 A ideia é que o registro do que foi
-realizado não altere inadvertidamente o
-plano-base,
+realizado
 
-00:01:13.891 --> 00:01:17.177
-preservando a diferença entre o planejado e
-o que aconteceu.
+00:01:18.074 --> 00:01:20.576
+não altere inadvertidamente o plano-base,
 
-00:01:17.762 --> 00:01:21.140
-O catálogo nutricional introduz um problema
-diferente.
+00:01:20.676 --> 00:01:24.366
+preservando a diferença entre o planejado
+e o que aconteceu.
 
-00:01:21.250 --> 00:01:27.462
+00:01:24.807 --> 00:01:28.369
+O catálogo nutricional introduz um
+problema diferente.
+
+00:01:28.469 --> 00:01:31.625
 O acervo precisa estar disponível para
-consulta, mas isso não significa que todos
-os seus dados tenham de
+consulta, mas
 
-00:01:27.572 --> 00:01:32.564
-ser incorporados ao documento inicial que o
+00:01:31.625 --> 00:01:34.780
+isso não significa que todos os seus dados
+tenham de
+
+00:01:34.880 --> 00:01:37.498
+ser incorporados ao documento inicial que
+o
+
+00:01:37.498 --> 00:01:40.299
 navegador carrega para apresentar a
 aplicação.
 
-00:01:33.178 --> 00:01:39.355
-A arquitetura registrada separou o catálogo
-do HTML inicial e passou a carregá-lo
-conforme a operação.
+00:01:40.765 --> 00:01:44.040
+A arquitetura registrada separou o
+catálogo do HTML
 
-00:01:39.465 --> 00:01:46.826
+00:01:44.040 --> 00:01:47.250
+inicial e passou a carregá-lo conforme a
+operação.
+
+00:01:47.350 --> 00:01:51.219
 Essa abordagem permite estudar o peso da
-estrutura inicial sem confundir a
-otimização com a simples remoção de
-informações do produto.
+estrutura inicial sem
 
-00:01:47.428 --> 00:01:52.885
+00:01:51.219 --> 00:01:55.649
+confundir a otimização com a simples
+remoção de informações do produto.
+
+00:01:56.098 --> 00:02:01.648
 No baseline histórico de outubro, o HTML
 inicial passou de três milhões, dois mil,
 
-00:01:52.995 --> 00:01:58.649
+00:02:01.748 --> 00:02:04.532
 duzentos e trinta e um bytes para duzentos
-e quarenta e oito mil, oitocentos e oitenta
+e
+
+00:02:04.532 --> 00:02:07.568
+quarenta e oito mil, oitocentos e oitenta
 bytes.
 
-00:01:58.759 --> 00:02:01.162
+00:02:07.668 --> 00:02:09.866
 O binário nutricional foi mantido.
 
-00:02:01.762 --> 00:02:09.378
-Essa diferença corresponde a uma redução de
-aproximadamente noventa e um vírgula sete
-por cento no tamanho do HTML inicial.
+00:02:10.307 --> 00:02:14.237
+Essa diferença corresponde a uma redução
+de aproximadamente
 
-00:02:09.488 --> 00:02:16.477
+00:02:14.237 --> 00:02:18.435
+noventa e um vírgula sete por cento no
+tamanho do HTML inicial.
+
+00:02:18.535 --> 00:02:22.110
 É uma medição de bytes, não de segundos de
-carregamento, e não equivale à redução de
-todo o catálogo ou aplicativo.
+carregamento,
 
-00:02:17.095 --> 00:02:21.507
+00:02:22.110 --> 00:02:25.813
+e não equivale à redução de todo o
+catálogo ou aplicativo.
+
+00:02:26.265 --> 00:02:30.788
 Outra frente envolveu a recuperação diante
 de falhas e atualizações.
 
-00:02:21.617 --> 00:02:28.304
+00:02:30.888 --> 00:02:34.484
 O trabalho documentou versionamento de
-cache, verificação de integridade e
-snapshots anteriores à restauração.
+cache, verificação
 
-00:02:28.414 --> 00:02:33.929
+00:02:34.484 --> 00:02:37.766
+de integridade e snapshots anteriores à
+restauração.
+
+00:02:37.866 --> 00:02:40.460
 A proposta é reduzir o risco de substituir
+
+00:02:40.460 --> 00:02:43.178
 um histórico válido por dados
 incompatíveis.
 
-00:02:34.512 --> 00:02:40.886
+00:02:43.640 --> 00:02:46.514
 No checkpoint de vinte e um de outubro,
-foram registradas trinta e três
-verificações PWA e trinta e
+foram
 
-00:02:40.996 --> 00:02:48.449
+00:02:46.514 --> 00:02:49.898
+registradas trinta e três verificações PWA
+e trinta e
+
+00:02:49.998 --> 00:02:53.868
 três verificações de navegador de ponta a
-ponta aprovadas, além de verificações no
-PostgreSQL relacionadas a políticas de
+ponta aprovadas,
 
-00:02:48.559 --> 00:02:51.102
+00:02:53.868 --> 00:02:58.005
+além de verificações no PostgreSQL
+relacionadas a políticas de
+
+00:02:58.105 --> 00:03:00.623
 acesso e chamadas de procedimentos.
 
-00:02:51.720 --> 00:02:56.898
+00:03:01.098 --> 00:03:03.957
 O teste de funcionamento em produção
-daquele relatório estava bloqueado por
+daquele
+
+00:03:03.957 --> 00:03:06.816
+relatório estava bloqueado por
 autenticação.
 
-00:02:57.008 --> 00:03:05.042
-Assim, as evidências históricas não aprovam
-o estado atual do servidor, a sincronização
-com contas reais ou o desempenho em um
-iPhone.
+00:03:06.916 --> 00:03:11.361
+Assim, as evidências históricas não
+aprovam o estado atual do servidor,
 
-00:03:05.152 --> 00:03:07.567
+00:03:11.361 --> 00:03:15.243
+a sincronização com contas reais ou o
+desempenho em um iPhone.
+
+00:03:15.343 --> 00:03:17.903
 São camadas diferentes de validação.
 
-00:03:08.178 --> 00:03:16.178
+00:03:18.348 --> 00:03:22.525
 Tiago acompanhou decisões de arquitetura e
-recuperação, definiu prioridades de
-integridade e solicitou comparações entre
-versões.
+recuperação, definiu
 
-00:03:16.288 --> 00:03:21.802
+00:03:22.525 --> 00:03:26.835
+prioridades de integridade e solicitou
+comparações entre versões.
+
+00:03:26.935 --> 00:03:29.738
 A implementação, a investigação e as
-revisões foram assistidas por inteligência
+revisões
+
+00:03:29.738 --> 00:03:32.542
+foram assistidas por inteligência
 artificial.
 
-00:03:21.912 --> 00:03:28.217
-O próximo marco exige testes autorizados de
+00:03:32.642 --> 00:03:35.411
+O próximo marco exige testes autorizados
+de
+
+00:03:35.411 --> 00:03:38.567
 login, sincronização, persistência e
 dispositivo.
 
-00:03:28.803 --> 00:03:34.620
+00:03:39.015 --> 00:03:42.001
 O Evolaro mostra como uma melhoria de
-software pode ser quantificada sem exagerar
-seus efeitos.
+software
 
-00:03:34.730 --> 00:03:43.159
+00:03:42.001 --> 00:03:45.116
+pode ser quantificada sem exagerar seus
+efeitos.
+
+00:03:45.216 --> 00:03:49.522
 Reduzir bytes, preservar informações e
-documentar os limites dos testes são etapas
-distintas de uma evolução tecnicamente
-responsável.
+documentar os limites dos
+
+00:03:49.522 --> 00:03:54.165
+testes são etapas distintas de uma
+evolução tecnicamente responsável.

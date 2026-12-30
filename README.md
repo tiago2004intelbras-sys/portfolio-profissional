@@ -1,22 +1,31 @@
-# Portfólio profissional — Tiago Luiz Pereira | V4
+# Portfólio profissional — Tiago Luiz Pereira | V5
 
-Portfólio profissional de projetos pessoais em engenharia, QA, inteligência artificial aplicada e jogos. Quatro estudos de caso independentes, com evidências identificadas, correções, metodologia e limitações. Endereço oficial: https://tiago2004intelbras-sys.github.io/portfolio-profissional/. A V3 permanece recuperável no commit `35065013ceb2ac7c41d4c3ab295530e8d7549a7e`.
+Estudos de caso independentes em software, QA, inteligência artificial aplicada e jogos. A V5 aprimora a V4 pública (commit `71a982c8b25c36972053fcde5480c5235bf46bb8`) com narração neural local, captação real histórica dos quatro projetos e dossiês técnicos interativos nativos da web.
 
-## Experiência V4
+## Conteúdo e método
 
-- Apresentação institucional de 1min26s.
-- Estudos completos: ATA 3min44s, Vale do Ipê 3min42s, LIA 3min56s e Evolaro 3min44s.
-- Quatro resumos de 27–31 segundos; duração total aproximada de 18min29s.
-- Narração sintética em português brasileiro (Piper Faber, não a voz de Tiago); trilha procedural original. H.264/AAC em 1280×720, legendas sincronizadas, capítulos e transcrições. Sem reprodução automática.
-- Imagens e vídeos de evidências históricas, protótipos e visualizações explicativas identificados; não representam homologação de todas as funções em produção.
-- Navegação responsiva, galeria, índice navegável, animações com respeito à preferência de movimento reduzido, vídeo carregado somente sob demanda.
-- Arquitetura estática HTML/CSS/JS, com HTTPS e sem dependências externas ou banco de dados. Nenhuma credencial, código-fonte privado ou dado real de clientes.
+- Apresentação institucional, quatro documentários e quatro resumos narrados, com legendas, capítulos, transcrições e mídia carregada sob demanda.
+- Gameplay histórico do ATA e Vale do Ipê, sem atribuir às versões atuais ou apresentar FPS medido; navegação efetiva de distribuições históricas do LIA e Evolaro em contextos isolados e demonstrativos.
+- Quatro dossiês de evidências e fluxos explicativos SVG acessíveis por teclado e toque, com variações responsivas.
+- Português brasileiro, narração sintética Kokoro `pm_santa` (não é a voz de Tiago); trilha ambiente procedural original.
+- Projetos pessoais desenvolvidos com assistência de IA; os registros distinguem autoria, hipótese, implementação, teste, simulação e limites.
+- Site estático sem framework ou dependência de runtime externa, banco, API comercial, dados reais de cliente ou código privado dos projetos.
 
-## Autoria
-Tiago Luiz Pereira — [tiago2004intelbras-sys](https://github.com/tiago2004intelbras-sys). Desenvolvimento dos projetos pessoais assistido por IA. Evidências técnicas distinguem observação, simulação e teste. O portfólio apresenta competências, não garante entrevista ou contratação.
+## Origem e licenciamento
 
-## Rollback
-A V3 permanece disponível no histórico. Caso necessário, reverta o commit da V4 sem reescrever o histórico e valide as cinco rotas e os ativos.
+Kokoro 82M e vozes (Apache-2.0): https://huggingface.co/hexgrad/Kokoro-82M. Inferência local pelo wrapper Kokoro-ONNX (MIT), https://github.com/thewh1teagle/kokoro-onnx. Referência de narração sintética histórica da V4: Piper Faber medium, corpus de treinamento CC0 e base Hi-Fi TTS reader 92 de Cori Samuel (CC BY 4.0; https://www.openslr.org/92/; https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_BR/faber/medium/MODEL_CARD). Nenhum modelo ou engine é distribuído neste site. Imagens e capturas identificadas são materiais autorizados dos projetos pessoais, diagramas explicativos ou protocolos históricos. Fontes Inter e Playfair Display SIL OFL na composição audiovisual.
 
-## Validação
-166/166 verificações funcionais em Chromium; 15 variantes responsivas; 10 scans axe sem achados automáticos; 172 referências locais íntegras. Lighthouse mobile (mediana de três): Performance 98, Accessibility 100, Best Practices 100, SEO 100. Sem homologação em iPhone físico ou avaliação humana de contratação.
+## Autor e rollback
+
+Tiago Luiz Pereira — [tiago2004intelbras-sys](https://github.com/tiago2004intelbras-sys). Desenvolvimento assistido por IA. Endereço oficial: https://tiago2004intelbras-sys.github.io/portfolio-profissional/. A V4 permanece recuperável no histórico. Se necessário reverta o commit da V5 sem reescrever histórico e verifique rotas e vídeos; não há garantia de contratação.
+
+## Duração dos filmes completos
+
+- intro-full: 1min25s.
+- ata-full: 4min02s.
+- vale-full: 3min49s.
+- lia-full: 4min05s.
+- evolaro-full: 3min54s.
+
+## Validação da V5
+318/318 verificações funcionais; 15 combinações de página/resolução; 225 referências locais verificadas, 10 scans axe sem violações automatizadas. Lighthouse mobile mediana: Performance 98, Accessibility 100, Best Practices 100, SEO 100. WER do mesmo roteiro narrado de 199 palavras: 13,07% na V4 e 6,53% na V5; ASR não mede naturalidade humana. Sem homologação física no iPhone ou avaliação de contratação.

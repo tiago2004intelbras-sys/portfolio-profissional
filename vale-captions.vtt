@@ -1,189 +1,250 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.992
+00:00:00.140 --> 00:00:04.787
 Vale do Ipê, Luz da Serra, é um projeto de
 jogo rural em duas dimensões.
 
-00:00:05.102 --> 00:00:10.547
+00:00:04.887 --> 00:00:07.444
 Seu mundo em pixel art foi concebido para
+
+00:00:07.444 --> 00:00:10.314
 exploração, convivência e pequenas
 atividades,
 
-00:00:10.657 --> 00:00:15.405
+00:00:10.414 --> 00:00:15.278
 com atenção especial ao controle de
 personagens em dispositivos móveis.
 
-00:00:16.012 --> 00:00:19.889
+00:00:15.723 --> 00:00:19.542
 A primeira preocupação é tornar os
 percursos compreensíveis.
 
-00:00:19.999 --> 00:00:26.640
+00:00:19.642 --> 00:00:22.969
 A escala visual do cenário, os pontos de
-interesse e a presença de personagens
-precisam orientar o jogador
+interesse e
 
-00:00:26.750 --> 00:00:30.825
+00:00:22.969 --> 00:00:26.359
+a presença de personagens precisam
+orientar o jogador
+
+00:00:26.459 --> 00:00:30.683
 sem depender de uma interface que esconda
 uma parte importante do mundo.
 
-00:00:31.428 --> 00:00:37.210
+00:00:31.140 --> 00:00:33.838
 Registros históricos de gameplay mostram a
+
+00:00:33.838 --> 00:00:37.177
 exploração de regiões e a interação com
 personagens.
 
-00:00:37.320 --> 00:00:44.565
-Eles ajudam a entender o desenvolvimento da
-experiência visual, mas pertencem a versões
-específicas e não constituem uma
+00:00:37.277 --> 00:00:41.242
+Eles ajudam a entender o desenvolvimento
+da experiência visual,
 
-00:00:44.675 --> 00:00:47.426
+00:00:41.242 --> 00:00:44.765
+mas pertencem a versões específicas e não
+constituem uma
+
+00:00:44.865 --> 00:00:47.511
 avaliação atual de desempenho no aparelho.
 
-00:00:48.012 --> 00:00:52.830
+00:00:47.973 --> 00:00:52.748
 Na animação do herói, a proposta não era
 simplesmente produzir mais imagens.
 
-00:00:52.940 --> 00:00:58.071
+00:00:52.848 --> 00:00:55.929
 A identidade do personagem deveria
-permanecer clara ao caminhar em diferentes
-direções.
+permanecer
 
-00:00:58.181 --> 00:01:04.602
+00:00:55.929 --> 00:00:58.736
+clara ao caminhar em diferentes direções.
+
+00:00:58.836 --> 00:01:02.197
 Roupa, silhueta, proporções e continuidade
-das poses têm influência direta sobre a
-qualidade percebida.
+das poses
 
-00:01:05.220 --> 00:01:10.166
+00:01:02.197 --> 00:01:05.428
+têm influência direta sobre a qualidade
+percebida.
+
+00:01:05.890 --> 00:01:10.967
 O atlas da versão zero ponto quarenta e
 três contém cento e vinte e oito quadros.
 
-00:01:10.276 --> 00:01:15.257
+00:01:11.067 --> 00:01:13.462
 Essa contagem documenta a dimensão do
+
+00:01:13.462 --> 00:01:16.439
 material produzido, não sua qualidade
 isolada.
 
-00:01:15.367 --> 00:01:19.836
+00:01:16.539 --> 00:01:21.062
 É necessário examinar como os quadros se
 relacionam durante cada movimento.
 
-00:01:20.428 --> 00:01:24.132
+00:01:21.515 --> 00:01:25.419
 Entre os critérios de inspeção estão os
 pontos de apoio dos pés,
 
-00:01:24.242 --> 00:01:28.584
-o pivô de cada pose e a ligação entre o fim
-e o começo de um ciclo.
+00:01:25.519 --> 00:01:29.530
+o pivô de cada pose e a ligação entre o
+fim e o começo de um ciclo.
 
-00:01:28.694 --> 00:01:34.453
+00:01:29.630 --> 00:01:32.441
 Uma animação coerente exige que esses
-elementos permaneçam estáveis quando os
-quadros são reproduzidos.
+elementos
 
-00:01:35.053 --> 00:01:43.145
+00:01:32.441 --> 00:01:35.731
+permaneçam estáveis quando os quadros são
+reproduzidos.
+
+00:01:36.182 --> 00:01:40.785
 No comparativo histórico da versão zero
-ponto um ponto cinco, a locomoção e o
-comportamento visual dos personagens foram
-registrados em vídeo.
+ponto um ponto cinco, a locomoção
 
-00:01:43.256 --> 00:01:49.269
-Observar os dois estados é mais informativo
-do que atribuir uma nota estética à
-quantidade de quadros.
+00:01:40.785 --> 00:01:45.074
+e o comportamento visual dos personagens
+foram registrados em vídeo.
 
-00:01:49.887 --> 00:01:54.043
-Outra frente investigou possíveis bloqueios
-durante o deslocamento.
+00:01:45.174 --> 00:01:48.479
+Observar os dois estados é mais
+informativo do que
 
-00:01:54.153 --> 00:02:00.539
+00:01:48.479 --> 00:01:51.851
+atribuir uma nota estética à quantidade de
+quadros.
+
+00:01:52.307 --> 00:01:56.403
+Outra frente investigou possíveis
+bloqueios durante o deslocamento.
+
+00:01:56.503 --> 00:01:59.812
 Um personagem preso pode ter causas
-diferentes: uma colisão, um alvo de
-interação fora do alcance ou até
+diferentes: uma
 
-00:02:00.649 --> 00:02:03.609
+00:01:59.812 --> 00:02:03.186
+colisão, um alvo de interação fora do
+alcance ou até
+
+00:02:03.286 --> 00:02:06.209
 um problema visual de ordenação de
 elementos.
 
-00:02:03.719 --> 00:02:07.434
+00:02:06.309 --> 00:02:09.829
 Essas hipóteses precisam ser avaliadas
 separadamente.
 
-00:02:08.053 --> 00:02:12.477
+00:02:10.307 --> 00:02:12.840
 A auditoria comparou as versões zero ponto
+
+00:02:12.840 --> 00:02:15.555
 cinquenta e um e zero ponto cinquenta e
 dois,
 
-00:02:12.587 --> 00:02:15.803
+00:02:15.655 --> 00:02:18.684
 em Godot quatro ponto sete ponto dois no
 Linux.
 
-00:02:15.913 --> 00:02:21.474
+00:02:18.784 --> 00:02:21.770
 Foram sondados dezoito mil novecentos e
-oitenta pontos por candidata em janelas de
+oitenta
+
+00:02:21.770 --> 00:02:24.501
+pontos por candidata em janelas de
 análise.
 
-00:02:22.095 --> 00:02:28.643
+00:02:24.973 --> 00:02:28.687
 Em cinco trajetos equivalentes, o recorte
-avaliado não apresentou divergências de
-colisão entre as candidatas.
+avaliado não
 
-00:02:28.753 --> 00:02:32.108
+00:02:28.687 --> 00:02:32.469
+apresentou divergências de colisão entre
+as candidatas.
+
+00:02:32.569 --> 00:02:36.025
 O experimento usou entradas sintéticas
 equivalentes.
 
-00:02:32.218 --> 00:02:37.965
+00:02:36.125 --> 00:02:39.321
 Não comprova que todo o mapa esteja livre
-de problemas, nem que o toque funcione da
-mesma forma no iPhone.
+de problemas,
 
-00:02:38.553 --> 00:02:42.210
+00:02:39.321 --> 00:02:42.226
+nem que o toque funcione da mesma forma no
+iPhone.
+
+00:02:42.682 --> 00:02:46.372
 O salvamento também foi tratado como
 requisito de evolução.
 
-00:02:42.320 --> 00:02:49.054
+00:02:46.472 --> 00:02:50.291
 O checkpoint da versão zero ponto quarenta
-e três preservou o salvamento direto e
-registrou um diagnóstico de encerramento.
+e três preservou o
 
-00:02:49.164 --> 00:02:54.609
+00:02:50.291 --> 00:02:54.110
+salvamento direto e registrou um
+diagnóstico de encerramento.
+
+00:02:54.210 --> 00:02:57.037
 O critério estrito de encerramento
-permaneceu pendente, assim como a validação
-física do toque.
+permaneceu
 
-00:02:55.220 --> 00:03:03.858
+00:02:57.037 --> 00:03:00.115
+pendente, assim como a validação física do
+toque.
+
+00:03:00.557 --> 00:03:05.025
 Tiago estabeleceu objetivos de arte,
-legibilidade e controle mobile, revisou
-comparações visuais e solicitou testes
-reproduzíveis.
+legibilidade e controle mobile,
 
-00:03:03.968 --> 00:03:09.738
+00:03:05.025 --> 00:03:09.033
+revisou comparações visuais e solicitou
+testes reproduzíveis.
+
+00:03:09.133 --> 00:03:12.193
 Ferramentas de inteligência artificial
-apoiaram a criação, a implementação e a
-investigação técnica.
+apoiaram a
 
-00:03:09.848 --> 00:03:14.388
+00:03:12.193 --> 00:03:15.316
+criação, a implementação e a investigação
+técnica.
+
+00:03:15.416 --> 00:03:19.768
 As decisões e as limitações são
 apresentadas de maneira explícita.
 
-00:03:14.970 --> 00:03:17.199
+00:03:20.223 --> 00:03:22.421
 O desenvolvimento está pausado.
 
-00:03:17.309 --> 00:03:24.995
+00:03:22.521 --> 00:03:26.500
 Uma futura retomada deve partir de uma
-versão identificada, repetir as
-verificações de colisão e salvamento e
-observar
+versão identificada,
 
-00:03:25.105 --> 00:03:30.585
-o controle no dispositivo antes de aumentar
-o tamanho do mapa ou acrescentar novos
+00:03:26.500 --> 00:03:30.413
+repetir as verificações de colisão e
+salvamento e observar
+
+00:03:30.513 --> 00:03:33.403
+o controle no dispositivo antes de
+aumentar o
+
+00:03:33.403 --> 00:03:36.358
+tamanho do mapa ou acrescentar novos
 sistemas.
 
-00:03:31.178 --> 00:03:36.519
-Vale do Ipê demonstra uma forma de pensar a
+00:03:36.807 --> 00:03:39.542
+Vale do Ipê demonstra uma forma de pensar
+a
+
+00:03:39.542 --> 00:03:42.467
 criação de jogos: a arte define a
 experiência,
 
-00:03:36.629 --> 00:03:42.109
+00:03:42.567 --> 00:03:45.676
 e os testes ajudam a verificar se essa
-experiência continua consistente quando o
-projeto muda.
+experiência
+
+00:03:45.676 --> 00:03:48.349
+continua consistente quando o projeto
+muda.

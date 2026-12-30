@@ -1,26 +1,29 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:05.177
+00:00:00.140 --> 00:00:04.596
 Vale do Ipê é um jogo rural em pixel art,
 com exploração e personagens.
 
-00:00:05.287 --> 00:00:09.026
+00:00:04.696 --> 00:00:08.109
 A experiência exige movimentos legíveis e
 coerentes.
 
-00:00:09.637 --> 00:00:13.213
+00:00:08.557 --> 00:00:11.906
 O atlas do herói registra cento e vinte e
 oito quadros.
 
-00:00:13.323 --> 00:00:19.360
+00:00:12.006 --> 00:00:15.326
 Uma auditoria comparou cinco trajetos
-equivalentes sem divergência de colisão no
-recorte sintético.
+equivalentes
 
-00:00:19.970 --> 00:00:23.952
+00:00:15.326 --> 00:00:18.513
+sem divergência de colisão no recorte
+sintético.
+
+00:00:18.973 --> 00:00:22.493
 Tiago acompanha a direção e os testes
 assistidos por IA.
 
-00:00:24.062 --> 00:00:28.079
+00:00:22.593 --> 00:00:26.263
 O projeto está pausado e aguarda futura
 validação física.
