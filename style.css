@@ -202,3 +202,6 @@
 .case-preview a:hover img{filter:brightness(1.04)}.case-preview figcaption{margin-top:6px;font-size:.69rem;color:var(--muted)}
 @media(max-width:700px){.v5 .case-fast{grid-template-columns:1fr;gap:16px}.v5 .case-fast>div+div{padding-left:0}.case-preview img{height:104px}.v5 .engineering-flow{scroll-margin-top:120px}}
 @media(prefers-reduced-motion:reduce){.case-preview img{transition:none}}
+
+/* LinkedIn contact: secondary to project exploration. */
+.hero-contact{margin:4px 0 0;font-size:.83rem;font-weight:650}.hero-contact a{display:inline-flex;align-items:center;gap:6px;min-height:44px;text-decoration:underline;text-underline-offset:4px}.hero-contact a:hover{color:var(--accent)}
